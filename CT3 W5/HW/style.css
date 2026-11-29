@@ -1,0 +1,168 @@
+:root {
+  color-scheme: light;
+  --ink: #171717;
+  --blue: #244bff;
+  --pink: #ff2e88;
+  --lime: #d7ff00;
+  --orange: #ff5a1f;
+  --cyan: #00e5ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  background-color: var(--orange);
+  background-image:
+    radial-gradient(circle at 50% 50%, var(--cyan) 0 17%, transparent 17.5%),
+    conic-gradient(
+      from 45deg,
+      var(--lime) 0deg 90deg,
+      var(--blue) 90deg 180deg,
+      var(--pink) 180deg 270deg,
+      var(--orange) 270deg 360deg
+    );
+  background-size: 240px 240px;
+  background-attachment: fixed;
+}
+
+button {
+  padding: 18px 42px;
+  border: 9px solid var(--ink);
+  color: var(--lime);
+  background: var(--blue);
+  box-shadow: 8px 8px 0 var(--pink);
+  cursor: pointer;
+  font: inherit;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translate(-3px, -3px);
+  box-shadow: 11px 11px 0 var(--pink);
+}
+
+button:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 5px 5px 0 var(--pink);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+#startButton {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%) scale(4);
+}
+
+#startButton:hover:not(:disabled) {
+  transform: translate(calc(-50% - 3px), calc(-50% - 3px)) scale(4.04);
+}
+
+#startButton:active:not(:disabled) {
+  transform: translate(calc(-50% + 3px), calc(-50% + 3px)) scale(3.96);
+}
+
+.started #startButton {
+  position: static;
+  display: block;
+  margin: 24px auto 44px;
+  transform: none;
+}
+
+.started #startButton:hover:not(:disabled),
+.started #startButton:active:not(:disabled) {
+  transform: translate(-3px, -3px);
+}
+
+.step {
+  width: min(1100px, calc(100% - 40px));
+  margin: 36px auto 64px;
+  padding: clamp(20px, 4vw, 48px);
+  border: 9px solid var(--ink);
+  background: white;
+  box-shadow: 12px 12px 0 var(--blue);
+  text-align: center;
+}
+
+.step h2 {
+  margin: 0;
+  color: var(--blue);
+  font-size: clamp(24px, 4vw, 38px);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+
+.step p {
+  margin: 12px 0;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.step img {
+  --image-background: var(--lime);
+  --image-shadow: var(--pink);
+  display: block;
+  width: 100%;
+  max-height: 80vh;
+  margin: 24px auto 0;
+  border: 9px solid var(--ink);
+  background: var(--image-background);
+  box-shadow: 12px 12px 0 var(--image-shadow);
+  object-fit: contain;
+  transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+
+#playAgainButton {
+  display: block;
+  margin: 0 auto 72px;
+  color: white;
+  background: var(--orange);
+}
+
+.hidden {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  button {
+    padding: 16px 30px;
+    font-size: 20px;
+  }
+
+  #startButton {
+    transform: translate(-50%, -50%) scale(2.5);
+  }
+
+  #startButton:hover:not(:disabled) {
+    transform: translate(calc(-50% - 3px), calc(-50% - 3px)) scale(2.55);
+  }
+
+  #startButton:active:not(:disabled) {
+    transform: translate(calc(-50% + 3px), calc(-50% + 3px)) scale(2.45);
+  }
+
+  .step {
+    width: calc(100% - 28px);
+    margin-bottom: 48px;
+    box-shadow: 8px 8px 0 var(--blue);
+  }
+
+  .step img {
+    box-shadow: 8px 8px 0 var(--image-shadow);
+  }
+}
