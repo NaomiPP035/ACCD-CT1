@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="theme.css">
+    <title>Living Contours | Process Documentation</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Living Contours</h1>
+        <h2>Creative Technology 3 — Process Documentation</h2>
+
+        <p>
+            An exploration of continuous growth, expansion,
+            decay, and regeneration through a generative visual system.
+        </p>
+
+        <a href="https://naomipp035.github.io/ACCD-CT1/CT3%20W3/index.html"
+           target="_blank">
+            <button>click to surf</button>
+        </a>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>01 — Concept</h2>
+
+            <p>
+                Living Contours explores the continuous cycle of nature:
+                growing, spreading, decaying, and regenerating.
+                Inspired by organic formations, the project investigates
+                how a visual system can evolve through a set of
+                computational rules.
+            </p>
+
+            <p>
+                In nature, growth is rarely linear or predictable.
+                Forms expand into their surroundings, overlap with
+                other structures, gradually disappear, and create
+                conditions for new formations to emerge.
+            </p>
+
+            <p>
+                I wanted to translate these behaviors into a
+                generative visual language, where contours constantly
+                change while remaining part of the same system.
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>02 — System Logic</h2>
+
+            <p>
+                The system is structured around four recurring stages:
+            </p>
+
+            <h3>Growth</h3>
+            <p>
+                New contours begin to emerge from the visual field.
+                Small formations gradually develop into organic shapes.
+            </p>
+
+            <h3>Expansion</h3>
+            <p>
+                Existing contours extend and spread across the canvas.
+                Their movement is influenced by procedural noise,
+                producing irregular and unpredictable boundaries.
+            </p>
+
+            <h3>Decay</h3>
+            <p>
+                As formations evolve, parts of their contours begin
+                to fragment, fade, or disappear.
+            </p>
+
+            <h3>Regeneration</h3>
+            <p>
+                New formations emerge as older structures disappear,
+                allowing the cycle to continue without a fixed endpoint.
+            </p>
+
+            <p>
+                Growth → Expansion → Decay → Regeneration → Growth
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>03 — Technical Development</h2>
+
+            <p>
+                The visual system was developed in TouchDesigner,
+                combining procedural noise, Python scripting,
+                and GLSL shaders.
+            </p>
+
+            <h3>System Structure</h3>
+
+            <p>
+                The network includes a Noise TOP, Script TOP,
+                GLSL TOP, and Out TOP.
+                These operators work together to generate,
+                update, and render the evolving contours.
+            </p>
+
+            <figure>
+                <img src="CT3 W5 S1.png"
+                     alt="TouchDesigner network and generated visual output"
+                     width="900">
+
+                <figcaption>
+                    Figure 1. TouchDesigner network structure
+                    and visual output of Living Contours.
+                </figcaption>
+            </figure>
+
+            <h3>Python and Simulation</h3>
+
+            <p>
+                Python scripts are used within the TouchDesigner
+                environment to support the simulation process.
+                The Script TOP provides a programmable component
+                within the procedural system.
+            </p>
+
+            <figure>
+                <img src="CT3 W5 S2.png"
+                     alt="Python callback script in TouchDesigner"
+                     width="900">
+
+                <figcaption>
+                    Figure 2. Python callback script used
+                    during the development of the system.
+                </figcaption>
+            </figure>
+
+            <h3>GLSL Rendering</h3>
+
+            <p>
+                The GLSL TOP is used to process and render the
+                organic visual patterns. Shader-based rendering
+                allows the system to produce curved boundaries,
+                variations in thickness, and fragmented contours.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>04 — Visual Language</h2>
+
+            <p>
+                The visual composition uses a light background
+                and red organic contours.
+                Different levels of opacity and line thickness
+                create a sense of overlapping formations,
+                suggesting different stages of growth and decay.
+            </p>
+
+            <p>
+                Some contours appear continuous and clearly defined,
+                while others become fragmented or partially transparent.
+                These differences communicate the coexistence of
+                emerging, developing, and disappearing structures.
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>05 — Reflection</h2>
+
+            <p>
+                Through this project, I explored how a simple set
+                of computational rules can generate complex
+                and continuously changing visual behavior.
+            </p>
+
+            <p>
+                The process also raised questions about how
+                digital simulations represent natural processes.
+                Even when the system follows predetermined rules,
+                its visual outcomes can appear spontaneous,
+                irregular, and organic.
+            </p>
+
+            <p>
+                Living Contours remains an experiment in creating
+                a visual system that suggests life through
+                continuous transformation.
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Living Contours — Creative Technology 3</p>
+        <p>Process Documentation | 2026</p>
+    </footer>
+
+</body>
+</html>
